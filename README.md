@@ -6,7 +6,7 @@ This app helps users manage daily tasks with features like task completion, dele
 ---
 
 ## 🚀 Live Demo
-🔗 https://your-live-link-here
+🔗 https://aravk18.github.io/TodoList-APP/
 
 ---
 
@@ -38,6 +38,6 @@ This app helps users manage daily tasks with features like task completion, dele
 
 ```bash
 git clone https://github.com/Aravk18/TodoList-App
-cd your-repo-name
+cd TodoList-App
 npm install
 npm run dev
